@@ -1,0 +1,24 @@
+# MDS Release Notes
+
+## v2.0 RC1 (1st June 2011)
+
+### Deprecation notice
+
+Please note that [this version - v2](https://mds.datacite.org) has different URL the the [previous one - v1](https://api.datacite.org). The reason is that v2 is not backwards compatible with v1. 
+
+By end of August 2011 v2 will became the only way to mint DOIs with DataCite. All other APIs and interfaces will be retired. This include direct access to TIB's Handle and TIB's SOAP interface. DataCite members are still free to develop their own systems but those systems will be required to use MDS v2 as a backend.
+
+### Major changes
+1. Support for [schema repository](http://schema.datacite.org): many versions of schemas are accepted - please see example document [here](http://schema.datacite.org/meta/kernel-2.1/example/datacite-metadata-sample-v2.1.xml), notice how you need to declare schema in root element.
+1. Simplified API: Only one method POST (both for create and update), no query params required. Please read  [the documentation](https://mds.datacite.org/static/apidoc). 
+
+### Minor changes
+1. API documentation cleaned up: sample code moved to [github](https://github.com/datacite/mds/tree/master/client)
+1. Better debugging and diagnostics to help diagnosing users reported problems
+1. Check if DOI inside metadata file matches dataset's DOI
+1. Location header in POST response 
+1. GET methods on both /doi and /metadata
+1. Only XML specifying schemas located at http://schema.datacite.org/meta in the root element will be accepted
+1. DELETE metadata is idempotent i.e. calling it repeatedly results in inactive dataset (in order to undelete call POST again)
+1. Everyone can (and should) use 10.5072 for testing - no need to assign this prefix
+1. multiple UI improvements e.g. list of datacentres contains number of datasets
