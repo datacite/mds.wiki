@@ -6,7 +6,7 @@
 1. No more beta! After fixing bugs for the last 6 months are are finally ready to drop beta status.
 1. A new URL: [https://mds.datacite.org](https://mds.datacite.org). There are two reasons: (a) v2 is not backwards compatible with v1 (b) soon we will have more services the only Metadata Store (e.g. search). Each service will provide user interface for humans and API for machines, thus there will be more then one API.
 1. Support for [schema repository](http://schema.datacite.org): many versions of schemas are accepted - please see example document [here](http://schema.datacite.org/meta/kernel-2.1/example/datacite-metadata-sample-v2.1.xml), notice how you need to declare schema in root element.
-1. Simplified API: Only one method POST (both for create and update), no query params required. Please read  [the documentation](https://mds.datacite.org/static/apidoc). 
+1. Streamlined API: based on early users' feedback the API is simplified - only one method (POST) for create and update DOI and metadata, GET method for both DOI and metadata, no more query params. Please read carefully [the documentation](https://mds.datacite.org/static/apidoc). 
 
 ### Minor changes
 1. API documentation cleaned up: sample code moved to [github](https://github.com/datacite/mds/tree/master/client)
