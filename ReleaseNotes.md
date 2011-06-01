@@ -9,6 +9,7 @@ At the moment MDS v1 is is located at [https://api.datacite.org](https://api.dat
 By end of August 2011 v2 will become the only way to mint DOIs with DataCite. All other APIs and interfaces will be retired by end of August 2011. This includes direct access to TIB's Handle server and TIB's SOAP interface. DataCite members are still free to develop their own systems but those systems will be required to use MDS v2 as a backend.
 
 ### Major changes
+1. A new URL: [https://mds.datacite.org](https://mds.datacite.org)
 1. Support for [schema repository](http://schema.datacite.org): many versions of schemas are accepted - please see example document [here](http://schema.datacite.org/meta/kernel-2.1/example/datacite-metadata-sample-v2.1.xml), notice how you need to declare schema in root element.
 1. Simplified API: Only one method POST (both for create and update), no query params required. Please read  [the documentation](https://mds.datacite.org/static/apidoc). 
 
