@@ -3,7 +3,7 @@
 ## v2.0.0 (1 June 2011)
 
 ### Deprecation notice
-From 1 September 2011, v2 (mds.datacite.org) will be the only way to mint DOIs with DataCite. All other APIs and interfaces will be retired, including direct access to TIB's Handle server and TIB's SOAP interface. DataCite members are still free to develop their own systems but those systems will be required to use MDS v2 as a backend.
+From 1 September 2011, v2 of the DataCite Metadata Store (mds.datacite.org) will be the only way to mint DOIs with DataCite. All other APIs and interfaces will be retired, including api.datacite.org, direct access to TIB's Handle server, and TIB's SOAP interface. DataCite members are still free to develop their own systems but those systems will be required to use MDS v2 as a backend.
 
 ### Major changes
 1. No more beta! After fixing bugs for the last six months are ready to drop beta status
