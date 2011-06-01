@@ -4,7 +4,7 @@
 
 ### Deprecation notice
 
-At the moment MDS v1 is is located at [https://api.datacite.org](https://api.datacite.org). With v2 we are moving to a different URL: [https://mds.datacite.org](https://mds.datacite.org) so has different URL then v1. The reason is that v2 is not backwards compatible with v1. 
+At the moment MDS v1 is located at [https://api.datacite.org](https://api.datacite.org). With v2 we are moving to a different URL: [https://mds.datacite.org](https://mds.datacite.org) so has different URL then v1. The reason is that v2 is not backwards compatible with v1. 
 
 By end of August 2011 v2 will become the only way to mint DOIs with DataCite. All other APIs and interfaces will be retired by end of August 2011. This includes direct access to TIB's Handle server and TIB's SOAP interface. DataCite members are still free to develop their own systems but those systems will be required to use MDS v2 as a backend.
 
