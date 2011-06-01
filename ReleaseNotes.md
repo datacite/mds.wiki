@@ -3,34 +3,34 @@
 ## v2.0.0 (1 June 2011)
 
 ### Deprecation notice
-From 1 September 2011, v2 of the DataCite Metadata Store (mds.datacite.org) will be the only way to mint DOIs with DataCite. All other APIs and interfaces will be retired, including api.datacite.org, direct access to TIB's Handle server, and TIB's SOAP interface. DataCite members are still free to develop their own systems but those systems will be required to use MDS v2 as a backend.
+From 1 September 2011, v2 of the DataCite Metadata Store (mds.datacite.org) will be the only way to mint DOIs with DataCite. All other APIs and interfaces will be retired, including MDS API v1 at api.datacite.org, direct access to TIB's Handle server, and TIB's SOAP interface. DataCite members are still free to develop their own systems but those systems will be required to use MDS v2 as a backend.
 
 ### Major changes
-* No more beta! After fixing bugs for the last six months are ready to drop beta status
-* Support for [schema repository](http://schema.datacite.org): many versions of schemas are accepted. Please see [example document](http://schema.datacite.org/meta/kernel-2.1/example/datacite-metadata-sample-v2.1.xml). Note that you need to declare a schema in the root element.
+* No more beta! After fixing bugs for the last six months we are ready to drop beta status
+* Support for [schema repository](http://schema.datacite.org): many versions of schemas are accepted including the latest 2.1. Please see [example document](http://schema.datacite.org/meta/kernel-2.1/example/datacite-metadata-sample-v2.1.xml). Note that you need to declare a schema in the root element.
 * Streamlined API: based on feedback from users the API has been simplified. Only one method (POST) is used for creating and updating DOI and metadata, GET method is used for both DOI and metadata, and there are no more query parameters. Please read [the documentation](https://mds.datacite.org/static/apidoc) carefully. 
-* A new URL: [https://mds.datacite.org](https://mds.datacite.org). There are two reasons for the new location: (a) v2 is not backwards compatible with v1 (b) soon we will offer multiple services, so a single 'API' URL will not be sufficient. 
+* A new URL: [https://mds.datacite.org](https://mds.datacite.org). There are two reasons for the new location: (a) v2 is not backwards compatible with v1 (b) soon we will offer multiple services, so a single API URL will not be sufficient. 
 * Please note that only v2 will receive bugs fixes. v1 will operate until the end of August 2011. Both versions share the same database so there is no need for migration.
 
 ### Minor changes
 
 General:
 
-* Only XML specifying schemas located at http://schema.datacite.org/meta in the root element will be accepted
-* Everyone can (and should) use 10.5072 for testing. It is not necessary to assign the prefix to users
+* Only XML specifying schemas located at http://schema.datacite.org/meta in the root element will be accepted (please use schema version 2.1, version 2.0 of schema makes sense only with MDS v1)
+* Everyone can (and should) use 10.5072 for testing. It is not necessary to assign this prefix to new datacentres
 * Better debugging and diagnostics to help deal with reported problems
-* Check introduced to ensure that DOI inside metadata file matches dataset's DOI
+* A check introduced to ensure that DOI inside metadata file matches dataset's DOI
 
 API:
 
 * API documentation cleaned up. Sample code has moved to [github](https://github.com/datacite/mds/tree/master/client)
-* Location headers included in the POST response 
+* [Location headers](http://en.wikipedia.org/wiki/HTTP_location) included in the POST response 
 * GET methods on both /doi and /metadata
 * DELETE metadata is idempotent (i.e. calling it repeatedly results in inactive dataset). In order to undelete, call POST again
 
 User Interface:
 
-* Tooltips for most form fields (all)
+* Tooltips for most form fields (all levels)
 * Better prefix selection form (allocator/admin)
 * Show assigned datacentre per prefix (allocator/admin)
 * Switch to datacentre using a dropdown box (allocator/admin)
