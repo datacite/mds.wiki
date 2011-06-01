@@ -1,12 +1,12 @@
 # MDS Release Notes
 
-## v2.0 RC1 (1st June 2011)
+## v2.0.0 (1st June 2011)
 
 ### Deprecation notice
 
-Please note that [this version - v2](https://mds.datacite.org) has different URL the the [previous one - v1](https://api.datacite.org). The reason is that v2 is not backwards compatible with v1. 
+Please note that v2 is located at [https://mds.datacite.org](https://mds.datacite.org) so has different URL then v1 which is located at [https://api.datacite.org](https://api.datacite.org). The reason is that v2 is not backwards compatible with v1. 
 
-By end of August 2011 v2 will became the only way to mint DOIs with DataCite. All other APIs and interfaces will be retired. This include direct access to TIB's Handle and TIB's SOAP interface. DataCite members are still free to develop their own systems but those systems will be required to use MDS v2 as a backend.
+By end of August 2011 v2 will become the only way to mint DOIs with DataCite. All other APIs and interfaces will be retired by end of August 2011. This includes direct access to TIB's Handle server and TIB's SOAP interface. DataCite members are still free to develop their own systems but those systems will be required to use MDS v2 as a backend.
 
 ### Major changes
 1. Support for [schema repository](http://schema.datacite.org): many versions of schemas are accepted - please see example document [here](http://schema.datacite.org/meta/kernel-2.1/example/datacite-metadata-sample-v2.1.xml), notice how you need to declare schema in root element.
