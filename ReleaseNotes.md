@@ -14,7 +14,7 @@ From 1 September 2011, v2 of the DataCite Metadata Store (mds.datacite.org) will
 
 ### Minor changes
 1. API documentation cleaned up. Sample code has moved to [github](https://github.com/datacite/mds/tree/master/client)
-2. Better debugging and diagnostics to help diagnosing users reported problems
+2. Better debugging and diagnostics to help deal with reported problems
 3. Check introduced to ensure that DOI inside metadata file matches dataset's DOI
 4. Location headers included in the POST response 
 5. GET methods on both /doi and /metadata
