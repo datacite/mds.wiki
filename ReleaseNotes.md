@@ -1,5 +1,21 @@
 # DataCite Metadata Store (MDS) Release Notes
 
+## v2.1 (not yet released, scheduled 15 August 2011)
+
+### Major Changes
+
+* Datasets with test prefix are now purged automatically if they are not updated for 30 days
+* Framework for converting metadata. Will be used for fixing Metadata from MDS v1 and for converting deprecated schema versions. 
+
+### Minor Changes
+
+User Interface:
+
+* Namespace of metadata is shown
+* Flag to indicate if metadata is converted by MDS (see above)
+* Tooltips for table headers
+* Dataset list: show information about latest metadata
+
 ## v2.0.x
 
 These releases contains mostly bug fixes ([list fixed issues](https://github.com/datacite/mds/issues?milestone=4&state=closed)).
@@ -7,7 +23,7 @@ These releases contains mostly bug fixes ([list fixed issues](https://github.com
 ### v2.0.5 (21 July 2011)
 * General: Disallow spaces in DOI
 * API: ADMIN can now use API
-* UI: Show URL of DOI
+* User Interface: Show URL of DOI
 
 ### v2.0.4 (30 June 2011)
 ### v2.0.3 (15 June 2011)
@@ -16,7 +32,7 @@ These releases contains mostly bug fixes ([list fixed issues](https://github.com
 ### v2.0.2 (14 June 2011)
 ### v2.0.1 (8 June 2011)
 
-## v2.0.0 (1 June 2011)
+## v2.0 (1 June 2011)
 
 ### Deprecation notice
 From 1 September 2011, v2 of the DataCite Metadata Store (mds.datacite.org) will be the only way to mint DOIs with DataCite. All other APIs and interfaces will be retired, including MDS API v1 at api.datacite.org, direct access to TIB's Handle server, and TIB's SOAP interface. DataCite members are still free to develop their own systems but those systems will be required to use MDS v2 as a backend.
