@@ -1,5 +1,21 @@
 # DataCite Metadata Store (MDS) Release Notes
 
+## v2.0.x
+
+These releases contains mostly bug fixes ([list fixed issues](https://github.com/datacite/mds/issues?milestone=4&state=closed)).
+
+### v2.0.5 (21 July 2011)
+* General: Disallow spaces in DOI
+* API: ADMIN can now use API
+* UI: Show URL of DOI
+
+### v2.0.4 (30 June 2011)
+### v2.0.3 (15 June 2011)
+* User Interface: Remember Me on login form is now valid for 30 days
+
+### v2.0.2 (14 June 2011)
+### v2.0.1 (8 June 2011)
+
 ## v2.0.0 (1 June 2011)
 
 ### Deprecation notice
