@@ -1,6 +1,6 @@
 # DataCite Metadata Store (MDS) Release Notes
 
-## v2.1 (not yet released, scheduled 15 August 2011)
+## v2.1 (18 August 2011)
 
 ### Major Changes
 
