@@ -1,5 +1,14 @@
 # DataCite Metadata Store (MDS) Release Notes
 
+## v2.1.x
+
+These releases contains mostly bug fixes and minor enhancements ([list fixed issues](https://github.com/datacite/mds/issues?milestone=8&state=closed)).
+
+### v2.1.1 (28 September 2011)
+* General: list of prefixes for datacentre can now be empty (because test prefix is automatically available)
+* General: restrict list of URL protocols for DOI (`http`, `https`, `ftp`)
+* User Interface: better switch-to-user function (now on datacentre/allocator table and show page; show login pathway)
+
 ## v2.1 (18 August 2011)
 
 ### Major Changes
@@ -18,7 +27,7 @@ User Interface:
 
 ## v2.0.x
 
-These releases contains mostly bug fixes ([list fixed issues](https://github.com/datacite/mds/issues?milestone=4&state=closed)).
+These releases contains mostly bug fixes and minor enhancements ([list fixed issues](https://github.com/datacite/mds/issues?milestone=4&state=closed)).
 
 ### v2.0.5 (21 July 2011)
 * General: Disallow spaces in DOI
