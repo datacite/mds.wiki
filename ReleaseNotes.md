@@ -11,8 +11,6 @@
 
 * General: comment field added for allocators
 
-User interface:
-
 ## v2.1.x
 
 These releases contains mostly bug fixes and minor enhancements ([list fixed issues](https://github.com/datacite/mds/issues?milestone=8&state=closed)).
