@@ -1,5 +1,18 @@
 # DataCite Metadata Store (MDS) Release Notes
 
+## v2.2 (not yet released; scheduled: 6 October 2011)
+
+### Major Changes
+
+* Option to enable experimental features only for some users
+* Implement additional URLs for different media types (experimental feature)
+
+### Minor Changes
+
+* General: comment field added for allocators
+
+User interface:
+
 ## v2.1.x
 
 These releases contains mostly bug fixes and minor enhancements ([list fixed issues](https://github.com/datacite/mds/issues?milestone=8&state=closed)).
