@@ -1,6 +1,6 @@
 # DataCite Metadata Store (MDS) Release Notes
 
-## v2.2 (not yet released; scheduled: 6 October 2011)
+## v2.2 (not yet released; scheduled: 10 October 2011)
 
 ### Major Changes
 
@@ -9,7 +9,8 @@
 
 ### Minor Changes
 
-* General: comment field added for allocators
+* User Interface: comment field added for allocators
+* User Interface: checkbox to resend welcome mail (on update datacentre/allocator form)
 
 ## v2.1.x
 
