@@ -1,5 +1,14 @@
 # DataCite Metadata Store (MDS) Release Notes
 
+## v2.2.x
+
+These releases contains mostly bug fixes and minor enhancements ([list fixed issues](https://github.com/datacite/mds/issues?milestone=9&state=closed)).
+
+### v2.2.2 (not yet released)
+* add German translation
+
+### v2.2.1 (17 October 2011)
+
 ## v2.2 (10 October 2011)
 
 ### Major Changes
