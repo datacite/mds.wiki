@@ -1,4 +1,4 @@
-# DataCite Metadata Store (MDS) Release Notes
+# DataCite Metadata Store Release Notes
 
 Versioning policy:
 
