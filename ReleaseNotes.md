@@ -4,7 +4,8 @@
 
 These releases contains mostly bug fixes and minor enhancements ([list fixed issues](https://github.com/datacite/mds/issues?milestone=9&state=closed)).
 
-### v2.2.2 (not yet released)
+### v2.2.2 (26 October 2011)
+* support for localization
 * add German translation
 
 ### v2.2.1 (17 October 2011)
