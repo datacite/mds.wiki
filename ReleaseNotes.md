@@ -1,8 +1,14 @@
 # DataCite Metadata Store (MDS) Release Notes
 
-## v2.2.x
+Versioning policy:
 
-These releases contains mostly bug fixes and minor enhancements ([list fixed issues](https://github.com/datacite/mds/issues?milestone=9&state=closed)).
+* changes breaking downwards compatibility of API will increase _first_ digit
+* changes with major ui changes or changes of database schema will increase _second_ digit.
+* all other changes will increase _third_ digit.
+
+See [list of closed milestones](https://github.com/datacite/mds/issues/milestones?state=closed) for a more complete list of changes and bug fixes.
+
+## v2.2.x
 
 ### v2.2.2 (26 October 2011)
 * support for localization
@@ -23,8 +29,6 @@ These releases contains mostly bug fixes and minor enhancements ([list fixed iss
 * User Interface: checkbox to resend welcome mail (on update datacentre/allocator form)
 
 ## v2.1.x
-
-These releases contains mostly bug fixes and minor enhancements ([list fixed issues](https://github.com/datacite/mds/issues?milestone=8&state=closed)).
 
 ### v2.1.1 (28 September 2011)
 * General: list of prefixes for datacentre can now be empty (because test prefix is automatically available)
@@ -48,8 +52,6 @@ User Interface:
 * Dataset list: show information about latest metadata
 
 ## v2.0.x
-
-These releases contains mostly bug fixes and minor enhancements ([list fixed issues](https://github.com/datacite/mds/issues?milestone=4&state=closed)).
 
 ### v2.0.5 (21 July 2011)
 * General: Disallow spaces in DOI
