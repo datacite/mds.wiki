@@ -10,6 +10,9 @@ See [list of closed milestones](https://github.com/datacite/mds/issues/milestone
 
 ## v2.2.x
 
+### v2.2.3 (not yet released)
+* API: inform if operation was not executed due to testMode
+
 ### v2.2.2 (26 October 2011)
 * support for localization
 * add German translation
