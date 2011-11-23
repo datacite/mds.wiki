@@ -12,6 +12,7 @@ See [list of closed milestones](https://github.com/datacite/mds/issues/milestone
 
 ### v2.2.4 (not yet released)
 * UI: French translation added
+* UI: Button added to request a password change on "my account" page
 
 ### v2.2.3 (27 October 2011)
 * UI: fix annoying bug restraining an allocator/admin from logging out
