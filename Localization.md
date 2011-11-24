@@ -11,6 +11,7 @@ What is not localized:
 
 ## Available Language
 
+* French (v2.2.4)
 * German (v2.2.2)
 * English (from the beginning)
 
