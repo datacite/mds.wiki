@@ -1,3 +1,7 @@
+## What is the maximum size of metadata allowed to be uploaded?
+
+Currently you can upload up to 64 kBytes (2^16 Bytes) large xml files. 
+
 ## What is this test prefix (10.5072)?
 
 ## What does the created time stamp of a dataset mean?
