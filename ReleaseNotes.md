@@ -12,6 +12,7 @@ See [list of closed milestones](https://github.com/datacite/mds/issues/milestone
 
 ### v2.2.5 (26 January 2011)
 * UI: "My account" show number of DOIs per prefix; total number of DOIs does not include test DOIs anymore. 
+* UI: fix problem with session timeout and switch user functionality
 * API: add DOI, which has been parsed out of the metadata, to upload response.
 * allow updating of "legacy" DOIs (e.g. some which contain spaces)
 * always allow datacite.org as domain
