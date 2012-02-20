@@ -10,6 +10,12 @@ See [list of closed milestones](https://github.com/datacite/mds/issues/milestone
 
 ## v2.2.x
 
+### v2.2.5 (26 January 2011)
+* UI: "My account" show number of DOIs per prefix; total number of DOIs does not include test DOIs anymore. 
+* API: add DOI, which has been parsed out of the metadata, to upload response.
+* allow updating of "legacy" DOIs (e.g. some which contain spaces)
+* always allow datacite.org as domain
+
 ### v2.2.4 (24 November 2011)
 * UI: French translation added
 * UI: Button added to request a password change on "my account" page
