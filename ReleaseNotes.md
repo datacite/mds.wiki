@@ -18,6 +18,10 @@ See [list of closed milestones](https://github.com/datacite/mds/issues/milestone
 * Preparation for "No DOI without metadata"
  * add xml field to "Register new Dataset" (optional for now)
 
+### Minor Changes
+
+* Tracking time of actual minting of a DOI. Only internal for now.
+
 ## v2.2.x
 
 ### v2.2.5 (26 January 2011)
