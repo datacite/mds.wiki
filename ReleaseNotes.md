@@ -8,6 +8,16 @@ Versioning policy:
 
 See [list of closed milestones](https://github.com/datacite/mds/issues/milestones?state=closed) for a more complete list of changes and bug fixes.
 
+## v2.3 (not yet released)
+
+### Major Changes
+
+* Media (additional URLs for different media types)
+ * not an experiment any more
+ * API
+* Preparation for "No DOI without metadata"
+ * add xml field to "Register new Dataset" (optional for now)
+
 ## v2.2.x
 
 ### v2.2.5 (26 January 2011)
