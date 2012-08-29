@@ -20,7 +20,7 @@ See [list of closed milestones](https://github.com/datacite/mds/issues/milestone
 
 ### Minor Changes
 
-* Tracking time of actual minting of a DOI. Only internal for now.
+* Tracking time of actual minting of a DOI.
 
 ## v2.2.x
 
