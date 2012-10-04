@@ -8,7 +8,7 @@ Versioning policy:
 
 See [list of closed milestones](https://github.com/datacite/mds/issues/milestones?state=closed) for a more complete list of changes and bug fixes.
 
-## v2.3 (not yet released)
+## v3.0.0 (4 October 2012)
 
 ### Major Changes
 
