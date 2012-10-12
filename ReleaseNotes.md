@@ -8,6 +8,12 @@ Versioning policy:
 
 See [list of closed milestones](https://github.com/datacite/mds/issues/milestones?state=closed) for a more complete list of changes and bug fixes.
 
+## v3.0.x
+
+### v3.0.1 (12 October 2012)
+
+* fix: never overwrite _first_ minting time
+
 ## v3.0.0 (4 October 2012)
 
 ### Major Changes
