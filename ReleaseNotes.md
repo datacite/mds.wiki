@@ -1,10 +1,6 @@
 # DataCite Metadata Store Release Notes
 
-Versioning policy:
-
-* changes breaking downwards compatibility of API will increase _first_ digit
-* changes with major ui changes or changes of database schema will increase _second_ digit.
-* all other changes will increase _third_ digit.
+Versioning policy: http://semver.org/
 
 See [list of closed milestones](https://github.com/datacite/mds/issues/milestones?state=closed) for a more complete list of changes and bug fixes.
 
