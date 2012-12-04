@@ -4,6 +4,10 @@ Versioning policy: http://semver.org/
 
 See [list of closed milestones](https://github.com/datacite/mds/issues/milestones?state=closed) for a more complete list of changes and bug fixes.
 
+## v3.1.1 (5 December 2012)
+
+* increase metadata size limit to 1 MByte
+
 ## v3.1.0 (16 November 2012)
 
 * add `/status` url to check if server is operating normally and has connection to all relevant external services (like handle server)
