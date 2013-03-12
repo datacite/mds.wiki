@@ -4,6 +4,20 @@ Versioning policy: http://semver.org/
 
 See [list of closed milestones](https://github.com/datacite/mds/issues/milestones?state=closed) for a more complete list of changes and bug fixes.
 
+## v3.2.0 (12 March 2013)
+
+* increase allowed length of URLs to 2048
+* bulk creation of prefixes (for admins)
+* better selection of prefixes: show unused prefixes first; larger selection box
+* validity period of change password link increased
+* minor UI stuff:
+    * sort digits with more than 4 digits correctly
+    * add missing tooltips
+    * fix missing internationalisation 
+    * increase default size of lists; add upper bound
+    * better date format in tables
+    * linking to datacentre on show dataset screen
+
 ## v3.1.1 (5 December 2012)
 
 * increase metadata size limit to 1 MByte
