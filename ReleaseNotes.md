@@ -4,6 +4,13 @@ Versioning policy: http://semver.org/
 
 See [list of closed milestones](https://github.com/datacite/mds/issues/milestones?state=closed) for a more complete list of changes and bug fixes.
 
+## v3.2.x
+
+### v3.2.1 (24 October 2014)
+
+* change support url
+* do not restrict mime types
+
 ## v3.2.0 (12 March 2013)
 
 * increase allowed length of URLs to 2048
