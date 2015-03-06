@@ -4,7 +4,7 @@ Versioning policy: http://semver.org/
 
 See [list of closed milestones](https://github.com/datacite/mds/issues/milestones?state=closed) for a more complete list of changes and bug fixes.
 
-## v3.3.0 (? March 2015)
+## v3.3.0 (6 March 2015)
 
 * fix API behaviour for `GET /doi` if prefix is non-existing, foreign or test-prefix
 * fixes in api documentation
