@@ -6,6 +6,11 @@ See [list of closed milestones](https://github.com/datacite/mds/issues/milestone
 
 ## v3.2.x
 
+### v3.2.2 (19 November 2014)
+
+* fix security issues 
+* media: support for non-standard mime types
+
 ### v3.2.1 (24 October 2014)
 
 * change support url
