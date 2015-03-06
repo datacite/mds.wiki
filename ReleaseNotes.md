@@ -6,11 +6,11 @@ See [list of closed milestones](https://github.com/datacite/mds/issues/milestone
 
 ## v3.3.0 (? March 2015)
 
-* fixes in apidoc
-* fix API behaviour (`GET /doi` if prefix is non-existing, foreign or test-prefix)
-* increase metadata size
+* fix API behaviour for `GET /doi` if prefix is non-existing, foreign or test-prefix
+* fixes in api documentation
 * new api to list all datasets
 * new DataCite logo and color scheme
+* increase max metadata size
 * multiple minor bugfixes
 
 ## v3.2.x
