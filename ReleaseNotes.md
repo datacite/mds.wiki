@@ -4,6 +4,15 @@ Versioning policy: http://semver.org/
 
 See [list of closed milestones](https://github.com/datacite/mds/issues/milestones?state=closed) for a more complete list of changes and bug fixes.
 
+## v3.3.0 (? March 2015)
+
+* fixes in apidoc
+* fix API behaviour (`GET /doi` if prefix is non-existing, foreign or test-prefix)
+* increase metadata size
+* new api to list all datasets
+* new DataCite logo and color scheme
+* multiple minor bugfixes
+
 ## v3.2.x
 
 ### v3.2.2 (19 November 2014)
